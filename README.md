@@ -19,7 +19,7 @@ Measured result (reproduced by the notebook on every run):
 | Ω<sub>m</sub> (flat ΛCDM, *M* marginalised) | **0.327 ± 0.019** | Pantheon+ 0.334 ± 0.018 (Brout+22) · Planck 0.3153 ± 0.0073 |
 | χ²/dof | 0.884 (1369 dof) | — |
 | fitted *M*<sub>B</sub> | −19.36 mag | literature ≈ −19.3 |
-| total runtime | ≈ 70 s on a free Colab CPU | limit: 10 min |
+| total runtime | ≈ 70–90 s on a free Colab CPU | limit: 10 min |
 
 The interesting pedagogical result is the **negative control**: refitting with only the diagonal errors gives χ²/dof = 0.44. A χ² far below its expectation is not a better fit, it is a mis-stated error budget — and it is the reason the notebook insists on the covariance matrix rather than a column of error bars.
 
@@ -52,7 +52,7 @@ The 33 MB covariance matrix is **not** committed; it is downloaded once from the
 
 ## How to run
 
-**On Colab (the way the instructor will test it).** Open the badge above, then *Runtime → Run all*. Nothing has to be installed or uploaded: the notebook installs nothing that Colab lacks, downloads the covariance matrix, and caches it for the session. Expected runtime ≈ 70 s.
+**On Colab (the way the instructor will test it).** Open the badge above, then *Runtime → Run all*. Nothing has to be installed or uploaded: the notebook installs nothing that Colab lacks, downloads the covariance matrix, and caches it for the session. Expected runtime ≈ 70–90 s.
 
 **Locally.**
 
@@ -98,7 +98,7 @@ Four **predict-then-run** prompts (sections 1, 2, 3, 4) ask the audience to comm
 | requirement | where |
 |---|---|
 | runs on a fresh free-tier Colab with *Run all*, no manual steps | whole notebook; third cell locates `src/` or clones the repo |
-| total runtime under 10 min | ≈ 70 s measured; the reproducibility stamp prints it |
+| total runtime under 10 min | ≈ 80 s measured on this machine; the reproducibility stamp prints it |
 | dependencies pinned, install cell at the top | `requirements.txt`; first cell installs only if the runtime is behind |
 | all randomness seeded | `SEED = 2026`, `np.random.default_rng(seed)` everywhere |
 | no absolute paths, no local-only files | `pathlib` throughout; data by repo file or verified URL |
