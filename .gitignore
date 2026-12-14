@@ -1,0 +1,9 @@
+# downloaded data cache (the covariance matrix is fetched and checksum-verified at run time)
+cache/
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.DS_Store

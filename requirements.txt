@@ -1,0 +1,9 @@
+# Exact environment the lecture notebook was executed and verified in.
+# The notebook's first cell installs these only if the runtime is behind, so a
+# free Colab session is not forced to downgrade its own preinstalled stack.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+matplotlib==3.9.2
+# test-only
+pytest==8.3.2
