@@ -20,19 +20,16 @@
 ## 二、推到 GitHub（10 分钟）
 
 1. 在 GitHub 新建仓库，名字建议 `pantheon-omega-m-lecture`，**Public**（Colab 徽章要能访问）。
-2. 在本文件夹里执行：
+2. 这个文件夹**已经是一个 git 仓库并提交过一次**（`adabb51`），你只要接上远端推上去：
 
 ```bash
 cd pantheon-omega-m-lecture
-git init
-git add .
-git commit -m "One-hour notebook lecture: Omega_m from Pantheon+ supernovae"
 git branch -M main
 git remote add origin https://github.com/<你的用户名>/pantheon-omega-m-lecture.git
 git push -u origin main
 ```
 
-> `cache/` 已被 `.gitignore` 排除（33 MB 协方差矩阵在运行时自动下载并校验 SHA-256），仓库只有约 3 MB。
+> `cache/` 已被 `.gitignore` 排除（33 MB 协方差矩阵在运行时自动下载并校验 SHA-256），推上去的内容约 3.3 MB（其中 2.2 MB 是含全部输出和插图的 HTML）。
 
 3. **替换两处占位符**（就两处，`YOUR-GITHUB-USER`）：
 
@@ -85,7 +82,7 @@ pytest -q        # 应该是 25 passed
 
 ## 文件说明
 
-* `lecture.ipynb` — 上课用的课件本体（61 个单元，含 12 张图）
+* `lecture.ipynb` — 上课用的课件本体（62 个单元，含 12 张图）
 * `lecture_executed.html` — 断网/崩溃时的备份，也是给不装 Python 的评审看的版本
 * `solutions.ipynb` — 三道练习的完整答案（可直接运行）
 * `SPEAKER_NOTES.md` — 逐段讲稿、时间点、预设问答（现场用）
