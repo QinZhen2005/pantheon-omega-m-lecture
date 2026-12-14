@@ -1,6 +1,6 @@
 # From 1,371 supernovae to Ω<sub>m</sub> — a one-hour notebook lecture
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USER/pantheon-omega-m-lecture/blob/main/lecture.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/QinZhen2005/pantheon-omega-m-lecture/blob/main/lecture.ipynb)
 
 **Course:** Scientific Programming for Physics · **Assignment:** Final Assignment — One-Hour Notebook Lecture · **Route:** B (experimental data processing)
 
