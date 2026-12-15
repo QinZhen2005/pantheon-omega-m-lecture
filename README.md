@@ -42,6 +42,8 @@ data/Pantheon+SH0ES.dat    the release table, unmodified (0.58 MB, SHA-256 check
 data/reference_values.csv  published values used for comparison, each with its citation
 figures/                   two key figures exported for this README
 SPEAKER_NOTES.md           block-by-block script, timing, and prepared answers to likely questions
+BACKGROUND_NOTES.md        post-lecture supplement: how redshift is measured, where distances come from,
+                           why the correlations are physical, and why H0 cannot be measured here
 REFLECTION.md              one page: what reproduced, what did not, what I would change
 SUBMISSION_GUIDE.md        step-by-step submission checklist (Chinese)
 ```
